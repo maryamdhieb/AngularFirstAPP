@@ -1,0 +1,49 @@
+table {
+  width: 100%;
+}
+
+th {
+  font-weight: bold;
+  text-transform: capitalize;
+}
+
+td, th {
+  padding: 10px;
+}
+
+.add-btn {
+  margin-bottom: 20px;
+  padding: 6px 20px;
+  border-radius: 25px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.action-cell {
+  display: flex;
+  gap: 10px;
+}
+
+/* Boutons sans fond ni cadre */
+.edit-btn,
+.delete-btn {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+
+/* Hover léger */
+.edit-btn:hover mat-icon {
+  color: #1976d2; /* bleu Material */
+}
+
+.delete-btn mat-icon {
+  color: #e53935; /* rouge corbeille */
+}
+
+.delete-btn:hover mat-icon {
+  color: #b71c1c;
+  transform: scale(1.1);
+}
+
