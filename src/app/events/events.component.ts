@@ -19,7 +19,8 @@ export class EventsComponent implements AfterViewInit{
 
   // il faut un tableau vide pour puis etre rempli et lenvoyer au html
   //dataSource:Evt[]=[]
-  dataSource: MatTableDataSource<Evt> = new MatTableDataSource();  @ViewChild(MatPaginator) paginator!: MatPaginator;
+  dataSource: MatTableDataSource<Evt> = new MatTableDataSource();
+  @ViewChild(MatPaginator) paginator!: MatPaginator;
   @ViewChild(MatSort) sort!: MatSort;
   //injection des dependance au niveau du constructeur
     constructor( private EvtS : EvtService , private dialog:MatDialog) { 

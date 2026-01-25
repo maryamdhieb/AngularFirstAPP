@@ -11,9 +11,7 @@ import { MatDialog } from '@angular/material/dialog';
 
 })
 export class MemberComponent implements OnInit {
-  datasource:Member[]=[
-
-  ];
+  datasource:Member[]=[];
   // injection des dependances : member service
   constructor( private MS : MemberService , private dialog:MatDialog) { }
   //remplir data source avec les donnees recuperees a partir du service member service donc il faut injecter le service dans le composant
